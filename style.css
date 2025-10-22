@@ -1,16 +1,20 @@
 ul{
     display: flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
     align-items: center;
-    background-color: #111;
-    color: white;
+    background-color: rgba(7, 7, 187, 0.803);
+    color: rgb(240, 233, 233);
     padding: 15px 40px;
     position: sticky;
     top: 0;
     z-index: 100;
+    list-style: none;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: small;
 }
 body{
-    background-color: #f4f4f4;
+    background-color: #4ea9da;
 }
 *{
     margin: 0;
